@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">webService</string>
+
+    <!-- Hints del formulario -->
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_edad">Edad</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Teléfono (ej: 7777-8888)</string>
+    <string name="hint_dui">DUI (ej: 00000000-0)</string>
+
+    <!-- Label Spinner -->
+    <string name="label_sexo">Sexo</string>
+
+    <!-- Opciones del Spinner -->
+    <string-array name="opciones_sexo">
+        <item>Masculino</item>
+        <item>Femenino</item>
+        <item>Otro</item>
+    </string-array>
+
+    <!-- Botones -->
+    <string name="btn_enviar">Enviar</string>
+    <string name="btn_volver">Regresar a pantalla principal</string>
+    <string name="btn_cargando">Cargando…</string>
+    <string name="btn_ver_lista">Ver usuarios</string>
+
+    <!-- Título lista -->
+    <string name="titulo_lista">Lista de Usuarios</string>
+
+    <!-- Mensajes Toast -->
+    <string name="msg_campos_vacios">Por favor, completa todos los campos</string>
+    <string name="msg_error_obtener">Error al obtener datos</string>
+    <string name="msg_error_enviar">Error al enviar datos</string>
+
+</resources>
